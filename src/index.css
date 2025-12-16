@@ -211,3 +211,117 @@
     transform: scale(1);
   }
 }
+/* Dans votre fichier global.css ou tailwind.config.js */
+@keyframes line-expand {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) translateX(0);
+    opacity: 0.3;
+  }
+  25% {
+    transform: translateY(-10px) translateX(5px);
+    opacity: 0.5;
+  }
+  50% {
+    transform: translateY(5px) translateX(-5px);
+    opacity: 0.7;
+  }
+  75% {
+    transform: translateY(-5px) translateX(10px);
+    opacity: 0.5;
+  }
+}
+
+.animate-line-expand {
+  animation: line-expand 1s ease-out forwards;
+  animation-delay: 1s;
+}
+
+.animate-float {
+  animation: float 20s ease-in-out infinite;
+}
+
+ @keyframes textReveal {
+          0% {
+            transform: translateY(100%);
+            opacity: 0;
+          }
+          100% {
+            transform: translateY(0);
+            opacity: 1;
+          }
+        }
+        
+        @keyframes countUp {
+          0% {
+            opacity: 0;
+            transform: translateY(10px);
+          }
+          100% {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+        
+        .animate-text-reveal {
+          animation: textReveal 0.8s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+        }
+        
+        .animate-count-up {
+          animation: countUp 0.6s ease-out forwards;
+        }
+        
+        .text-gradient {
+          background-clip: text;
+          -webkit-background-clip: text;
+          background-image: linear-gradient(to right, var(--primary), var(--accent));
+          position: relative;
+          display: inline-block;
+        }
+        
+        .text-gradient::after {
+          content: '';
+          position: absolute;
+          bottom: -2px;
+          left: 0;
+          width: 100%;
+          height: 2px;
+          background: linear-gradient(to right, var(--primary), var(--accent));
+          transform: scaleX(0);
+          transform-origin: left;
+          transition: transform 0.3s ease;
+        }
+        
+        .text-gradient:hover::after {
+          transform: scaleX(1);
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 640px) {
+          .text-gradient::after {
+            height: 1px;
+          }
+        }
+
+        @keyframes text-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-text-reveal {
+  animation: text-reveal 0.8s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+}

@@ -19,6 +19,9 @@ export interface Listing {
   price?: string;
   media: Media[];
   createdAt: Date;
+  views: number;
+  likes: number;
+  isLiked: boolean;
 }
 
 export const CATEGORIES = [

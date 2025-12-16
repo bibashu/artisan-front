@@ -63,6 +63,21 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+
+                // Couleurs principales
+        terracotta: '#D96C4C',
+        sable: '#F4E3D7',
+        vertFeuille: '#6AA84F',
+
+        // Couleurs secondaires
+        bleuProfond: '#2C3E50',
+        orangeSoleil: '#F39C12',
+        beigeClair: '#FAF3E0',
+
+        // Couleurs neutres
+        grisFonce: '#333333',
+        grisClair: '#E0E0E0',
+
       },
       fontFamily: {
         display: ["Playfair Display", "serif"],

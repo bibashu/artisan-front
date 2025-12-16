@@ -31,6 +31,8 @@ export const mockListings: Listing[] = [
       { id: 'm3', type: 'image', url: 'https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=800' },
     ],
     createdAt: new Date('2024-01-20'),
+    views:15
+    
   },
   {
     id: '3',
