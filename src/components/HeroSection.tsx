@@ -25,8 +25,8 @@ export const HeroSection = () => {
           className="h-full w-full object-cover object-center lg:object-[center_30%] opacity-30"
         />
         {/* Effets de lumière */}
-        <div className="absolute top-0 left-1/4 h-96 w-96 rounded-full bg-bleuProfond/5 blur-3xl" />
-        <div className="absolute bottom-0 right-1/4 h-96 w-96 rounded-full bg-bleuProfond/5 blur-3xl" />
+        {/* <div className="absolute top-0 left-1/4 h-96 w-96 rounded-full bg-bleuProfond/5 blur-3xl" />
+        <div className="absolute bottom-0 right-1/4 h-96 w-96 rounded-full bg-bleuProfond/5 blur-3xl" /> */}
       </div>
 
       {/* Pattern décoratif subtil */}
